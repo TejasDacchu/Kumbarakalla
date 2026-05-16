@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme using Material 3 and Terracotta Branding -->
+    <style name="Theme.KumbaraKala" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Primary brand color -->
+        <item name="colorPrimary">@color/terracotta_primary</item>
+        <item name="colorOnPrimary">@color/terracotta_on_primary</item>
+        <item name="colorPrimaryContainer">@color/terracotta_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/terracotta_on_primary_container</item>
+
+        <!-- Secondary brand color -->
+        <item name="colorSecondary">@color/terracotta_secondary</item>
+        <item name="colorOnSecondary">@color/terracotta_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/terracotta_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/terracotta_on_secondary_container</item>
+
+        <!-- Background and Surface -->
+        <item name="android:windowBackground">@color/terracotta_background</item>
+        <item name="colorSurface">@color/terracotta_surface</item>
+        <item name="colorOnSurface">@color/terracotta_on_surface</item>
+        <item name="colorSurfaceVariant">@color/terracotta_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/terracotta_on_surface_variant</item>
+
+        <!-- Status bar and Navigation bar -->
+        <item name="android:statusBarColor">@color/terracotta_primary</item>
+        <item name="android:navigationBarColor">@color/terracotta_background</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">true</item>
+
+        <!-- Typography -->
+        <item name="textAppearanceTitleLarge">@style/TextAppearance.KumbaraKala.TitleLarge</item>
+    </style>
+
+    <style name="TextAppearance.KumbaraKala.TitleLarge" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/terracotta_text</item>
+    </style>
+</resources>

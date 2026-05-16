@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Core Brand Colors (Terracotta Theme) -->
+    <color name="terracotta_primary">#C1440E</color>
+    <color name="terracotta_on_primary">#FFFFFF</color>
+    <color name="terracotta_primary_container">#FFDBCC</color>
+    <color name="terracotta_on_primary_container">#3E1F00</color>
+
+    <color name="terracotta_secondary">#765848</color>
+    <color name="terracotta_on_secondary">#FFFFFF</color>
+    <color name="terracotta_secondary_container">#FFDBCC</color>
+    <color name="terracotta_on_secondary_container">#2B160B</color>
+
+    <color name="terracotta_background">#FFF8F2</color>
+    <color name="terracotta_on_background">#221A15</color>
+
+    <color name="terracotta_surface">#FFF8F2</color>
+    <color name="terracotta_on_surface">#221A15</color>
+    <color name="terracotta_surface_variant">#F4DED3</color>
+    <color name="terracotta_on_surface_variant">#52443C</color>
+
+    <color name="terracotta_outline">#85736B</color>
+    <color name="terracotta_error">#BA1A1A</color>
+
+    <!-- UI Helper Colors -->
+    <color name="terracotta_text">#3E1F00</color>
+    <color name="terracotta_hint">#803E1F00</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+</resources>

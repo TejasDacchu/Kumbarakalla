@@ -1,0 +1,42 @@
+<resources>
+    <string name="app_name">Kumbara-Kala</string>
+    <string name="welcome_artisan">Welcome, %1$s!</string>
+    <string name="preserving_tradition">Preserving tradition, digitally.</string>
+    <string name="get_started">Get Started</string>
+    <string name="artisan_name">Artisan Name</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="village_name">Village Name</string>
+    <string name="enter_app">Enter App</string>
+
+    <!-- Home Screen -->
+    <string name="manage_business">Manage your pottery business</string>
+    <string name="my_products">My Products</string>
+    <string name="create_story_card">Create Story Card</string>
+    <string name="my_profile">My Profile</string>
+    <string name="sign_out">Sign Out</string>
+    <string name="emoji_pottery">🏺</string>
+    <string name="emoji_art">🎨</string>
+    <string name="emoji_profile">👤</string>
+
+    <!-- Product Catalog -->
+    <string name="edit_product">Edit Product</string>
+    <string name="delete_product">Delete Product</string>
+    <string name="delete_confirmation">Are you sure you want to delete %1$s?</string>
+    <string name="add_new_pottery">Add New Pottery</string>
+    <string name="save_product">Save Product</string>
+
+    <!-- Story Card -->
+    <string name="select_product">Select Product</string>
+    <string name="benefit_theme">Benefit Theme</string>
+    <string name="health">Health</string>
+    <string name="eco">Eco</string>
+    <string name="cultural">Cultural</string>
+    <string name="generate_card">Generate Card</string>
+    <string name="share_on_whatsapp">Share on WhatsApp</string>
+    <string name="save_to_gallery">Save to Gallery</string>
+
+    <!-- Notifications -->
+    <string name="product_saved">Product Saved Successfully</string>
+    <string name="please_fill_fields">Please fill all fields</string>
+    <string name="card_saved">Card saved to gallery!</string>
+</resources>
